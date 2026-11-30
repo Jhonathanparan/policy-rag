@@ -1,0 +1,100 @@
+[
+  {
+    "question": "How many days do I have to submit a business expense?",
+    "relevant": [
+      "expenses-current"
+    ]
+  },
+  {
+    "question": "Do I need an itemized receipt for a $26 expense?",
+    "relevant": [
+      "expenses-current"
+    ]
+  },
+  {
+    "question": "When can I replace an aging laptop?",
+    "relevant": [
+      "hardware"
+    ]
+  },
+  {
+    "question": "Will you reimburse a chair for a new remote employee?",
+    "relevant": [
+      "remote-equipment"
+    ]
+  },
+  {
+    "question": "Can I get help paying for an exam to earn a certification?",
+    "relevant": [
+      "training"
+    ]
+  },
+  {
+    "question": "How much notice for a two-week vacation?",
+    "relevant": [
+      "leave"
+    ]
+  },
+  {
+    "question": "My company phone was stolen. How long do I have to tell someone?",
+    "relevant": [
+      "incident"
+    ]
+  },
+  {
+    "question": "Can I expense a cab from the airport?",
+    "relevant": [
+      "transport"
+    ]
+  },
+  {
+    "question": "How long does Finance keep expense receipts?",
+    "relevant": [
+      "records"
+    ]
+  },
+  {
+    "question": "Can a visitor walk around unescorted?",
+    "relevant": [
+      "visitor"
+    ]
+  },
+  {
+    "question": "Will the company chip in for professional development?",
+    "relevant": [
+      "training"
+    ]
+  },
+  {
+    "question": "How soon must I tell someone if my work machine goes missing?",
+    "relevant": [
+      "incident"
+    ]
+  },
+  {
+    "question": "Who needs to sign off on a work trip involving a hotel?",
+    "relevant": [
+      "travel-approval"
+    ]
+  },
+  {
+    "question": "What's the spending cap for setting up my workstation at home?",
+    "relevant": [
+      "remote-equipment"
+    ]
+  },
+  {
+    "question": "What eligibility applies when my company computer is three years old?",
+    "relevant": [
+      "hardware"
+    ]
+  },
+  {
+    "question": "What is our parental leave allowance?",
+    "relevant": []
+  },
+  {
+    "question": "Can I get reimbursed for my personal vacation flights?",
+    "relevant": []
+  }
+]

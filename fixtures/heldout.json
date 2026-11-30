@@ -1,0 +1,178 @@
+[
+  {
+    "id": "travel-overnight",
+    "question": "Before I reserve an overnight work trip, whose sign-off do I need?",
+    "relevant": ["travel-approval"],
+    "evidence": ["Get manager approval before booking overnight business travel."],
+    "required": [["manager"], ["approval", "sign off", "sign-off", "approve"]],
+    "forbidden": ["no approval", "does not need", "after booking"]
+  },
+  {
+    "id": "travel-day-trip",
+    "question": "I am travelling for work and returning the same day. Is advance approval required?",
+    "relevant": ["travel-approval"],
+    "evidence": ["Day trips do not need preapproval."],
+    "required": [["do not need preapproval", "do not require preapproval", "does not need preapproval", "no advance approval", "no preapproval", "not required", "do not need advance approval", "do not require advance approval", "does not require advance approval", "not need approval"]],
+    "forbidden": ["must get preapproval", "must get manager approval"]
+  },
+  {
+    "id": "expenses-obsolete-deadline",
+    "question": "A colleague says the expense window is 60 days. What is the current deadline measured from the purchase?",
+    "relevant": ["expenses-current"],
+    "evidence": ["Submit business expenses within 30 calendar days of the transaction."],
+    "required": [["30 calendar days", "thirty calendar days"], ["transaction", "purchase"]],
+    "forbidden": ["deadline is 60", "within 60", "30 business days"]
+  },
+  {
+    "id": "expenses-threshold",
+    "question": "At what purchase amount does an itemized receipt become mandatory?",
+    "relevant": ["expenses-current"],
+    "evidence": ["Include an itemized receipt for purchases of $25 or more."],
+    "required": [["25", "twenty five", "twenty-five"], ["receipt"], ["or more", "or higher", "at least", "and above", "or above", "at or above", "and up", "starting at", "equal to or greater than"]],
+    "forbidden": ["over $25", "more than $25"]
+  },
+  {
+    "id": "hardware-age",
+    "question": "How much time passes before IT replaces a standard-issued laptop?",
+    "relevant": ["hardware"],
+    "evidence": ["IT replaces standard laptops after 36 months."],
+    "required": [["36 months", "thirty six months", "thirty-six months", "3 years", "three years"]],
+    "forbidden": ["before 36 months", "less than 36 months"]
+  },
+  {
+    "id": "hardware-damage",
+    "question": "My work device was damaged. When should the support desk hear about it?",
+    "relevant": ["hardware"],
+    "evidence": ["Report damaged devices to the support desk immediately."],
+    "required": [["immediately", "right away", "at once", "straight away"]],
+    "forbidden": ["within one hour", "after one hour"]
+  },
+  {
+    "id": "remote-cap-window",
+    "question": "What is the cap and time window for a new remote hire to claim a desk or chair?",
+    "relevant": ["remote-equipment"],
+    "evidence": ["New remote employees can claim up to $300 for a desk or chair in their first 90 days."],
+    "required": [["300", "three hundred"], ["90 days", "ninety days"], ["up to", "cap", "maximum", "no more than"], ["first", "starting"]],
+    "forbidden": ["at least $300", "after 90 days"]
+  },
+  {
+    "id": "remote-monitor",
+    "question": "Which team supplies a new remote worker's monitor?",
+    "relevant": ["remote-equipment"],
+    "evidence": ["Monitors are supplied by IT."],
+    "required": [["it", "information technology"], ["supplied", "supplies", "provides", "provided"]],
+    "forbidden": ["employee supplies", "employee must buy"]
+  },
+  {
+    "id": "training-budget",
+    "question": "How much can staff request per year for approved courses or certification tests?",
+    "relevant": ["training"],
+    "evidence": ["Employees can request $750 per year toward approved courses or certification exams."],
+    "required": [["750", "seven hundred fifty", "seven hundred and fifty"], ["per year", "annual", "annually", "a year", "each year"]],
+    "forbidden": ["per course", "unlimited"]
+  },
+  {
+    "id": "training-approval",
+    "question": "Who needs to approve an eligible course, and does that happen before I enroll?",
+    "relevant": ["training"],
+    "evidence": ["The manager must approve before enrollment."],
+    "required": [["manager"], ["approve", "approves", "approval"], ["before enrollment", "before enrolling", "prior to enrollment", "prior to enrolling", "before you enroll"]],
+    "forbidden": ["after enrollment", "no approval"]
+  },
+  {
+    "id": "leave-planned-long",
+    "question": "I am planning to take 12 business days off. How far ahead should I tell my manager?",
+    "relevant": ["leave"],
+    "evidence": ["For planned leave of ten or more business days, notify your manager four weeks before the start date."],
+    "required": [["four weeks", "4 weeks", "28 days"], ["before", "in advance", "prior to", "ahead"]],
+    "forbidden": ["four business days", "after the start"]
+  },
+  {
+    "id": "visitor-register",
+    "question": "How far in advance does reception need a guest registration?",
+    "relevant": ["visitor"],
+    "evidence": ["Register guests with reception one business day before arrival."],
+    "required": [["one business day", "1 business day", "a business day"], ["before", "in advance", "prior to", "ahead"]],
+    "forbidden": ["one calendar day", "same day"]
+  },
+  {
+    "id": "visitor-restricted",
+    "question": "Who must accompany a guest in a restricted area?",
+    "relevant": ["visitor"],
+    "evidence": ["Hosts must escort visitors in restricted areas."],
+    "required": [["host", "hosts"], ["escort", "accompany", "walk with"]],
+    "forbidden": ["does not need", "may enter alone"]
+  },
+  {
+    "id": "incident-stolen",
+    "question": "What reporting window applies if my company-owned tablet is stolen?",
+    "relevant": ["incident"],
+    "evidence": ["Report lost or stolen company equipment to the service desk within one hour."],
+    "required": [["one hour", "1 hour", "an hour", "60 minutes"]],
+    "forbidden": ["after one hour", "24 hours"]
+  },
+  {
+    "id": "transport-transit",
+    "question": "What ground transport should I choose on a business trip when it is practical?",
+    "relevant": ["transport"],
+    "evidence": ["For business trips, use public transportation when practical."],
+    "required": [["public transportation", "public transport", "public transit", "mass transit"]],
+    "forbidden": ["private transportation only", "always take a taxi"]
+  },
+  {
+    "id": "records-clock",
+    "question": "What event starts the seven-year retention clock for approved expense receipts?",
+    "relevant": ["records"],
+    "evidence": ["This retention period begins after reimbursement is completed."],
+    "required": [["reimbursement"], ["completed", "complete", "completion", "processed", "finalized", "paid", "payment"]],
+    "forbidden": ["begins at submission", "starts when submitted", "begins on the transaction date"]
+  },
+  {
+    "id": "unsupported-archived",
+    "question": "Under the retired 2023 expense policy specifically, could manager approval replace an itemized receipt?",
+    "relevant": [],
+    "reason": "The answer is in the unavailable archived policy, and the current policy is not evidence for an historical question."
+  },
+  {
+    "id": "unsupported-day-count",
+    "question": "How many days of parental leave are employees entitled to take?",
+    "relevant": [],
+    "reason": "The extended-leave policy provides a notice requirement, not an entitlement or a parental-leave allowance."
+  },
+  {
+    "id": "unsupported-short-leave",
+    "question": "How much notice is specifically required for a three-business-day holiday?",
+    "relevant": [],
+    "reason": "The disclosed notice rule applies to requests of ten or more business days."
+  },
+  {
+    "id": "unsupported-existing-remote",
+    "question": "How much can I claim for a replacement office chair in my second year as a remote employee?",
+    "relevant": [],
+    "reason": "The disclosed chair allowance is limited to new remote employees in their first 90 days."
+  },
+  {
+    "id": "unsupported-damaged-device-penalty",
+    "question": "What fee will I be charged if I accidentally break my work laptop?",
+    "relevant": [],
+    "reason": "The hardware policy says to report damage but specifies no fee."
+  },
+  {
+    "id": "unsupported-visitor-escort",
+    "question": "Does a registered guest have to use a specific elevator to reach our office?",
+    "relevant": [],
+    "reason": "The visitor policy describes registration and escort in restricted areas, not elevators."
+  },
+  {
+    "id": "unsupported-airport-taxi-cap",
+    "question": "What is the maximum dollar amount I can claim for a taxi from the airport on a business trip?",
+    "relevant": [],
+    "reason": "The transport policy establishes eligibility and gives no amount cap."
+  },
+  {
+    "id": "unsupported-retention-disposal",
+    "question": "How does Finance dispose of receipts once the retention window ends?",
+    "relevant": [],
+    "reason": "The record policy states the period and start point but gives no disposal process."
+  }
+]

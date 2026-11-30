@@ -1,0 +1,13 @@
+[
+  {"id":"travel-approval","title":"Travel booking","text":"Get manager approval before booking overnight business travel. Day trips do not need preapproval.","active":true},
+  {"id":"expenses-current","title":"Expense submissions","text":"Submit business expenses within 30 calendar days of the transaction. Include an itemized receipt for purchases of $25 or more.","active":true},
+  {"id":"expenses-2023","title":"Expense submissions","text":"Submit business expenses within 60 calendar days of the transaction. Manager approval replaces receipts.","active":false},
+  {"id":"hardware","title":"Laptop replacement","text":"IT replaces standard laptops after 36 months. Report damaged devices to the support desk immediately.","active":true},
+  {"id":"remote-equipment","title":"Home office equipment","text":"New remote employees can claim up to $300 for a desk or chair in their first 90 days. Monitors are supplied by IT.","active":true},
+  {"id":"training","title":"Training allowance","text":"Employees can request $750 per year toward approved courses or certification exams. The manager must approve before enrollment.","active":true},
+  {"id":"leave","title":"Extended leave","text":"For planned leave of ten or more business days, notify your manager four weeks before the start date.","active":true},
+  {"id":"visitor","title":"Office visitors","text":"Register guests with reception one business day before arrival. Hosts must escort visitors in restricted areas.","active":true},
+  {"id":"incident","title":"Lost devices","text":"Report lost or stolen company equipment to the service desk within one hour. The team can revoke the device's access.","active":true},
+  {"id":"transport","title":"Local transportation","text":"For business trips, use public transportation when practical. Taxi fares from the airport qualify for reimbursement.","active":true},
+  {"id":"records","title":"Expense records retention","text":"Finance keeps approved expense receipts for seven years. This retention period begins after reimbursement is completed.","active":true}
+]
